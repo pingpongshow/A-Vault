@@ -1,0 +1,11 @@
+.git
+data
+test-data
+.env
+**/node_modules
+**/dist
+**/__pycache__
+**/.pytest_cache
+.venv
+*.md
+crawler

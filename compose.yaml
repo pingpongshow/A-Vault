@@ -1,0 +1,77 @@
+name: avault
+
+x-app: &app
+  build:
+    context: .
+    args:
+      OCR_PACKAGES: ${OCR_PACKAGES:-tesseract-ocr-eng}
+  image: avault-app
+  restart: unless-stopped
+  environment: &env
+    PUID: ${PUID:-1000}
+    PGID: ${PGID:-1000}
+    TZ: ${TZ:-UTC}
+    CONTENT_PORT: ${CONTENT_PORT:-8481}
+    CONTENT_ORIGIN: ${CONTENT_ORIGIN:-}
+    SECURE_COOKIES: ${SECURE_COOKIES:-}
+    OCR_LANG: ${OCR_LANG:-eng}
+    OCR_WORKERS: ${OCR_WORKERS:-0}
+  volumes:
+    - ${DATA_DIR:-./data}:/data
+    - db:/db
+
+services:
+  app:
+    <<: *app
+    ports:
+      - "${PORT:-8480}:8480"
+      - "${CONTENT_PORT:-8481}:8481"
+    networks: [inside, outside]
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request as u; u.urlopen('http://127.0.0.1:8480/api/ping', timeout=4)"]
+      interval: 15s
+      timeout: 5s
+      start_period: 40s
+      start_interval: 1s
+
+  worker:
+    <<: *app
+    command: ["worker"]
+    depends_on:
+      app: { condition: service_healthy }
+    networks: [outside]
+    # Lets a running step finish cleanly.
+    stop_grace_period: 15s
+
+  kiwix:
+    image: ghcr.io/kiwix/kiwix-serve@sha256:7fb50a2b81e5806c63393c51d5777c71f18611b099ce90695e5cb973447a4ee3
+    restart: unless-stopped
+    command: ["--library", "--monitorLibrary", "--skipInvalid", "--nosearchbar", "--threads=8", "/library/library.xml"]
+    volumes:
+      - ${DATA_DIR:-./data}/library:/library:ro
+    depends_on:
+      app: { condition: service_healthy }
+    networks: [inside]
+
+  # Captures websites. It can see only the crawl folder, and cannot reach the other containers.
+  crawler:
+    build: ./crawler
+    image: avault-crawler
+    restart: unless-stopped
+    init: true
+    shm_size: 1gb
+    environment:
+      CRAWL_WORKERS: ${CRAWL_WORKERS:-2}
+    volumes:
+      - ${DATA_DIR:-./data}/crawl:/crawl
+    depends_on:
+      app: { condition: service_healthy }
+    networks: [crawl]
+
+networks:
+  inside: { internal: true }
+  outside: {}
+  crawl: {}
+
+volumes:
+  db: {}

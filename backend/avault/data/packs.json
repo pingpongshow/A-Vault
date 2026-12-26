@@ -1,0 +1,62 @@
+[
+ {
+  "id": "pocket",
+  "title": "Pocket",
+  "summary": "Water, food, first aid, knots, disaster guides, a medical encyclopedia and practical Q&A.",
+  "keys": [
+   "zimgit-water_en|",
+   "zimgit-food-preparation_en|",
+   "zimgit-medicine_en|",
+   "zimgit-knots_en|",
+   "zimgit-post-disaster_en|",
+   "irp.fas.org_en_military-medicine|",
+   "wikipedia_en_medicine|maxi",
+   "appropedia_en_all|maxi",
+   "outdoors.stackexchange.com_en_all|",
+   "ham.stackexchange.com_en_all|"
+  ]
+ },
+ {
+  "id": "household",
+  "title": "Household",
+  "summary": "Everything in Pocket, plus repair guides, health topics, gardening and all of Wikipedia as text.",
+  "keys": [
+   "zimgit-water_en|",
+   "zimgit-food-preparation_en|",
+   "zimgit-medicine_en|",
+   "zimgit-knots_en|",
+   "zimgit-post-disaster_en|",
+   "irp.fas.org_en_military-medicine|",
+   "wikipedia_en_medicine|maxi",
+   "appropedia_en_all|maxi",
+   "outdoors.stackexchange.com_en_all|",
+   "ham.stackexchange.com_en_all|",
+   "ifixit_en_all|",
+   "medlineplus.gov_en_all|",
+   "gardening.stackexchange.com_en_all|",
+   "wikipedia_en_all|nopic"
+  ]
+ },
+ {
+  "id": "everything",
+  "title": "Everything",
+  "summary": "Household with illustrated Wikipedia, plus the Survivor Library's scanned books.",
+  "keys": [
+   "zimgit-water_en|",
+   "zimgit-food-preparation_en|",
+   "zimgit-medicine_en|",
+   "zimgit-knots_en|",
+   "zimgit-post-disaster_en|",
+   "irp.fas.org_en_military-medicine|",
+   "wikipedia_en_medicine|maxi",
+   "appropedia_en_all|maxi",
+   "outdoors.stackexchange.com_en_all|",
+   "ham.stackexchange.com_en_all|",
+   "ifixit_en_all|",
+   "medlineplus.gov_en_all|",
+   "gardening.stackexchange.com_en_all|",
+   "wikipedia_en_all|maxi",
+   "survivorlibrary.com_en_all|"
+  ]
+ }
+]

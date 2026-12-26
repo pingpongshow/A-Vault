@@ -1,0 +1,9 @@
+defusedxml==0.7.1
+fastapi==0.168.5
+httpx==0.29.0
+libzim==4.1.0
+pypdf==6.21.4
+reportlab==4.5.1
+selectolax==0.4.13
+snowballstemmer==3.2.1
+uvicorn[standard]==0.58.0

@@ -1,0 +1,117 @@
+[
+ {
+  "title": "Severe bleeding",
+  "topic": "medical",
+  "steps": [],
+  "source": "",
+  "source_url": "",
+  "date": ""
+ },
+ {
+  "title": "Cardiac arrest",
+  "topic": "medical",
+  "steps": [
+   "If you see someone collapse, check to see whether the person responds to shouting and tapping on their body. Check for breathing and a pulse. If the person is not breathing normally and if they do not respond, call 9-1-1 for help.",
+   "Start CPR.",
+   "Locate an AED. Follow the AED’s verbal instructions to deliver a shock to restart the heart of the affected person.",
+   "Continue CPR until first responders arrive and take over."
+  ],
+  "source": "NIH NHLBI, Cardiac Arrest: Treatment",
+  "source_url": "https://www.nhlbi.nih.gov/health/cardiac-arrest/treatment",
+  "date": "2022-05-19"
+ },
+ {
+  "title": "Boil water",
+  "topic": "water",
+  "steps": [
+   "If water is cloudy, let it settle and filter it through a clean cloth, paper towel, or coffee filter.",
+   "Bring water to a rolling boil for at least one minute. At altitudes above 5,000 feet (1,000 meters), boil water for three minutes.",
+   "Let water cool naturally and store it in clean containers with covers."
+  ],
+  "source": "US EPA, Emergency Disinfection of Drinking Water",
+  "source_url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+  "date": "2026-02-24"
+ },
+ {
+  "title": "Disinfect water with bleach",
+  "topic": "water",
+  "steps": [
+   "Only use regular, unscented chlorine bleach products that are suitable for disinfection and sanitization as indicated on the label.",
+   "8 drops of 6% bleach, or 6 drops of 8.25% bleach, to each gallon of water. Double the amount of bleach if the water is cloudy, colored, or very cold.",
+   "Stir and let stand for 30 minutes. The water should have a slight chlorine odor. If it doesn’t, repeat the dosage and let stand for another 15 minutes before use."
+  ],
+  "source": "US EPA, Emergency Disinfection of Drinking Water",
+  "source_url": "https://www.epa.gov/ground-water-and-drinking-water/emergency-disinfection-drinking-water",
+  "date": "2026-02-24"
+ },
+ {
+  "title": "Hypothermia",
+  "topic": "medical",
+  "steps": [
+   "A temperature below 95 degrees is an emergency.",
+   "Signs: Shivering, exhaustion, confusion, fumbling hands, memory loss, slurred speech or drowsiness.",
+   "Actions: Go to a warm room. Warm the center of the body first—chest, neck, head and groin. Keep dry and wrapped up in warm blankets, including the head and neck."
+  ],
+  "source": "Ready.gov, Winter Weather",
+  "source_url": "https://www.ready.gov/winter-weather",
+  "date": "2026-11-03"
+ },
+ {
+  "title": "Frostbite",
+  "topic": "medical",
+  "steps": [
+   "Signs: Numbness, white or grayish-yellow skin, firm or waxy skin.",
+   "Actions: Go to a warm room. Soak in warm water. Use body heat to warm. Do not massage or use a heating pad."
+  ],
+  "source": "Ready.gov, Winter Weather",
+  "source_url": "https://www.ready.gov/winter-weather",
+  "date": "2026-11-03"
+ },
+ {
+  "title": "Heat stroke",
+  "topic": "medical",
+  "steps": [
+   "Signs: Extremely high body temperature (above 103 degrees F). Red, hot and dry skin with no sweat. Rapid, strong pulse. Dizziness, confusion or unconsciousness.",
+   "If you suspect heat stroke, call 9-1-1 or take the person to a hospital immediately. If possible, move the person suffering from heat stroke into a cool, shaded area. Remove any outer clothing.",
+   "Place a cold, wet cloth or ice pack on the head, neck, armpits, and groin. Alternatively, soak the person’s clothing with cool water. Elevate their feet."
+  ],
+  "source": "Ready.gov, Extreme Heat",
+  "source_url": "https://www.ready.gov/heat",
+  "date": "2026-07-16"
+ },
+ {
+  "title": "Generator and carbon monoxide",
+  "topic": "power",
+  "steps": [
+   "Generators and fuel should always be used outdoors and at least 20 feet away from windows, doors and attached garages.",
+   "Install working carbon monoxide detectors on every level of your home.",
+   "Let the generator cool before refueling. Fuel spilled on hot engine parts can ignite."
+  ],
+  "source": "Ready.gov, Power Outages",
+  "source_url": "https://www.ready.gov/power-outages",
+  "date": "2026-06-04"
+ },
+ {
+  "title": "Food in a power cut",
+  "topic": "food",
+  "steps": [
+   "Keep freezers and refrigerators closed. The refrigerator will keep food cold for about four hours. A full freezer will keep the temperature for about 48 hours.",
+   "Throw away any food that has been exposed to temperatures 40 degrees or higher for two hours or more, or that has an unusual odor, color or texture."
+  ],
+  "source": "Ready.gov, Power Outages",
+  "source_url": "https://www.ready.gov/power-outages",
+  "date": "2026-06-04"
+ },
+ {
+  "title": "Radiation",
+  "topic": "shelter",
+  "steps": [
+   "GET INSIDE: If warned of the possibility of a radiation hazard, immediately get inside the nearest building and move away from windows.",
+   "STAY INSIDE: Take shelter unless told otherwise. If possible, turn off fans, air conditioners, and forced-air heating units that bring air in from the outside. Close windows and doors.",
+   "STAY TUNED: Follow instructions from emergency response officials."
+  ],
+  "source": "Ready.gov, Radiation Emergencies",
+  "source_url": "https://www.ready.gov/radiation",
+  "date": "2025-01-07"
+ }
+]
